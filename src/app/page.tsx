@@ -1,7 +1,7 @@
 import Image from "next/image";
 import CopyButton from "@/components/CopyButton";
 import ProjectRegister, { ProjectLink, StatusPill } from "@/components/ProjectRegister";
-import { capabilities, cvFile, employerWork, experience, openToRoles, profile, proof, recognition, showCvDownload, skills } from "@/content/profile";
+import { capabilities, cvFile, employerWork, experience, experienceHeading, openToRoles, profile, projectsSection, proof, recognition, showCvDownload, skills } from "@/content/profile";
 import { featuredProjects, projects, showStatusAndLinks } from "@/content/projects";
 import portrait from "../../public/portrait.jpg";
 
@@ -106,12 +106,9 @@ export default function Page() {
         <section className="block" id="projects">
           <div className="wrap">
             <div className="head">
-              <span className="label">Independent projects</span>
-              <h2>Products I designed and built myself.</h2>
-              <p>
-                These are my own work, built in my own time, from the first design document to deployment. Most of the source is private, and
-                I am happy to walk through the architecture and code of any of them.
-              </p>
+              <span className="label">{projectsSection.label}</span>
+              <h2>{projectsSection.heading}</h2>
+              <p>{projectsSection.text}</p>
             </div>
             <div className="feat">
               {featuredProjects.map((p) => (
@@ -172,7 +169,7 @@ export default function Page() {
           <div className="wrap">
             <div className="head">
               <span className="label">Experience</span>
-              <h2>Fifteen years in IT, from support officer to technical lead.</h2>
+              <h2>{experienceHeading}</h2>
             </div>
             <div className="roles">
               {experience.map((e) => (
