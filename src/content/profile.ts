@@ -24,13 +24,13 @@ export const profile = {
   /** The full title as on LinkedIn, shown centred above the hero. One inner list per line. */
   titleLines: [
     ["Senior Software Engineer", "Solutions Architect", "Identity & Application Security", "Dynamics 365 CE / Power Platform Developer"],
-    ["C# .NET", "Microsoft Azure", "Distributed Systems & Integration", "Technical Leadership"],
+    ["C# .NET", "Microsoft Azure", "Distributed Systems & Integration", "Technical Leadership", "Head of Software Development"],
   ],
   headline: "I build the software that moves money and keeps the record straight.",
   summary:
-    "Ten years in C# and .NET across banking, payments, government revenue and logistics. I design secure, distributed systems on Azure, build on Dynamics 365 CE and the Power Platform, and have led teams as a Technical Lead. In my own time I design and build my own products, including a core banking platform for microfinance banks.",
+    "Ten years in C# and .NET across banking, payments, government revenue and logistics. I design secure, distributed systems on Azure, build on Dynamics 365 CE and the Power Platform, and have led and line managed a development team as a Technical Lead. Outside work, I build personal projects to keep learning.",
   description:
-    "Senior Software Engineer and Solutions Architect. Ten years in C# and .NET across banking, payments, government revenue and logistics, and nine independent products.",
+    "Senior Software Engineer and Solutions Architect. Ten years in C# and .NET across banking, payments, government revenue and logistics.",
   location: "Sheffield, UK",
   locationLong: "Sheffield, United Kingdom",
   portraitCaption: "C# · .NET · Azure",
@@ -45,12 +45,22 @@ export const profile = {
   },
 };
 
+/** The heading of the experience section. */
+export const experienceHeading = "Fifteen years in IT, from support officer to technical lead and Head of Software Development.";
+
+/** The heading and introduction of the projects section. */
+export const projectsSection = {
+  label: "Personal projects",
+  heading: "Things I build in my own time.",
+  text: "Building is how I keep learning: new architecture, security patterns and AI-assisted ways of working. Happy to walk through any of them.",
+};
+
 export const proof: { figure: string; text: string }[] = [
   { figure: "10 yrs", text: "building production systems in C# and .NET" },
-  { figure: "9", text: "independent products designed and built end to end" },
-  { figure: "20,000+", text: "users on revenue platforms I led across three Nigerian states" },
-  { figure: "Billions", text: "of naira in monthly revenue processed for those three states" },
-  { figure: "100k+", text: "API requests a day on the logistics services I build and run today" },
+  { figure: "20,000+", text: "users on revenue platforms I led for three state governments" },
+  { figure: "700+", text: "staff trained in the state-wide rollouts I project-managed" },
+  { figure: "5+", text: "developers line managed and coached as Technical Lead" },
+  { figure: "100k+", text: "API requests a day on the logistics services my team builds and supports" },
 ];
 
 export const capabilities: { title: string; text: string }[] = [
@@ -60,7 +70,7 @@ export const capabilities: { title: string; text: string }[] = [
   },
   {
     title: "APIs and integrations",
-    text: "RESTful services that connect payment gateways (Interswitch, Remita, NIBSS, Stripe), ERP systems and government platforms. Idempotent writes, signed webhooks, and an outbox with reconciliation so nothing is lost or sent twice.",
+    text: "RESTful services that connect payment gateways (Interswitch, Remita, Stripe), interbank settlement, ERP systems and government platforms. Idempotent writes, signed webhooks, and an outbox with reconciliation so nothing is lost or sent twice.",
   },
   {
     title: "Identity and application security",
@@ -76,7 +86,7 @@ export const capabilities: { title: string; text: string }[] = [
   },
   {
     title: "Technical leadership",
-    text: "As Technical Lead I set standards, coached a team of five and led state-wide rollouts that trained 700+ staff. I have presented platforms to 90+ stakeholders and run releases from development through to production.",
+    text: "As Technical Lead I set standards, line managed and coached a team of five and led state-wide rollouts that trained 700+ staff. I have presented platforms to 90+ stakeholders and run releases from development through to production.",
   },
   {
     title: "Legacy modernisation",
@@ -84,7 +94,7 @@ export const capabilities: { title: string; text: string }[] = [
   },
   {
     title: "AI-assisted engineering",
-    text: "I write the technical design first, then use Claude Code and GitHub Copilot to build against it. Every generated change is reviewed and tested, and no client data goes into a prompt.",
+    text: "I write the standards first, then have Claude Code and GitHub Copilot work to them; at work I led my team's adoption of an AI agent built that way. Every change is reviewed and tested.",
   },
 ];
 
@@ -93,20 +103,17 @@ export const employerWork: { employer: string; title: string; text: string; url?
   {
     employer: "ICMA Professional Services",
     title: "TaxSmart and PayOnline",
-    text: "State revenue platforms I led into production across Delta, Ogun and Oyo. Taxpayers pay by tax ID or assessment reference through Interswitch and XpressPayments.",
-    url: "https://payment.deltabir.com",
+    text: "State revenue platforms I led into production for three state governments. I led PayOnline and built its back end.",
   },
   {
     employer: "ICMA Professional Services",
     title: "Consolidated MDA Billing System",
     text: "Brings the assessments of every state agency into one bill per taxpayer, ending the duplicate bills that were often read as multiple taxation. I was lead developer.",
-    url: "https://cmbs.deltabir.com",
   },
   {
     employer: "ICMA Professional Services",
     title: "Taxpayer Self Service Platform",
     text: "Moved from Web Forms to ASP.NET Core APIs with a React and TypeScript front end. I built the API and its third-party integrations.",
-    url: "https://selfservice.deltairs.com",
   },
   {
     employer: "ICMA Professional Services",
@@ -116,7 +123,7 @@ export const employerWork: { employer: string; title: string; text: string; url?
   {
     employer: "ICMA Professional Services",
     title: "Payout disbursement platform",
-    text: "Built on secondment to a sister payments company: fund disbursement integrated with the NIBSS processor, plus revenue collection platforms for state banks. Asynchronous processing made it 30% faster.",
+    text: "Fund disbursement integrated with the national interbank settlement system. I was part of the team, on secondment to a sister payments company.",
   },
   {
     employer: "Advanced Supply Chain",
@@ -131,50 +138,50 @@ export const experience: { period: string; title: string; employer: string; text
     period: "Feb 2023 – Present",
     title: "Software Developer",
     employer: "Advanced Supply Chain Ltd",
-    text: "Build and run the warehouse and logistics APIs and the background-services platform. Set up the team's release manager rota, mentor junior developers and work with distributed teams.",
+    text: "Part of the team behind the warehouse and logistics APIs. Set up the release rota and work with distributed teams.",
   },
   {
     period: "Apr 2022 – Feb 2023",
     title: "Technical Lead / Senior Software Developer",
     employer: "ICMA Professional Services",
-    text: "Set technical direction and coding standards, coached 5+ developers, architected the API gateway and project-managed revenue system deployments to two states.",
+    text: "Line managed and coached 5+ developers, set coding standards and architected the API gateway.",
   },
   {
     period: "Apr 2021 – Mar 2022",
     title: "Senior Software Developer",
     employer: "ICMA Professional Services",
-    text: "Architected revenue collection platforms for state banks and, on secondment to a sister payments company, designed secure payment platforms including the Payout disbursement platform on NIBSS.",
+    text: "Lead developer on iPay; on secondment, part of the team building secure payment platforms.",
   },
   {
     period: "Feb 2019 – Mar 2021",
     title: "Software Developer",
     employer: "ICMA Professional Services",
-    text: "Lead developer on the web rewrite of the TaxSmart Suite, the billing system and the PayOnline portal. Introduced event-driven messaging, QR-code receipt verification, unit testing and CI/CD.",
+    text: "Lead developer on the TaxSmart web rewrite, the consolidated billing system and PayOnline.",
   },
   {
     period: "Jul 2016 – Jan 2019",
     title: "Junior Software Developer",
     employer: "ICMA Professional Services",
-    text: "Co-developed the original TaxSmart Suite, ran its deployment at a state internal revenue service and integrated with the Federal Road Safety Commission.",
+    text: "Co-developed the original TaxSmart Suite and ran its deployment at a state revenue service.",
   },
   {
     period: "Jun 2013 – Jul 2016",
     title: "Head, Application Implementation Officer",
     employer: "ICMA Professional Services",
-    text: "Headed the deployment, support and user training for all company software on site at a state internal revenue service: revenue monitoring, receipts, tax clearance certificates, reconciliation and audit.",
+    text: "Headed deployment, support and user training for our software at a state revenue service.",
   },
   {
     period: "Nov 2011 – Jun 2013",
     title: "Information Technology Officer",
     employer: "ICMA Professional Services",
-    text: "IT support and training for staff and clients, system repairs and software installation. Designed and deployed Arms-Trend, an offline taxpayer monitoring system, my first production software.",
+    text: "IT support and training. Built Arms-Trend, my first production software.",
   },
 ];
 
 export const skills: { group: string; items: string[] }[] = [
   { group: "Languages and frameworks", items: ["C#", ".NET 10", "ASP.NET Core", "Minimal APIs", "EF Core", "Blazor", "SignalR", "Hangfire", "Quartz.NET", "TypeScript", "React", "Next.js", ".NET MAUI", "T-SQL"] },
   { group: "Architecture", items: ["Modular monolith", "Microservices", "Clean Architecture", "Vertical Slice", "CQRS", "Domain-Driven Design", "Event-driven messaging", "Outbox pattern", "Backend-for-Frontend"] },
-  { group: "APIs and integrations", items: ["REST API design", "Webhooks", "Idempotent APIs", "NIBSS", "Interswitch", "Remita", "Stripe", "MassTransit", "RabbitMQ", "Azure Service Bus", "ERP integrations"] },
+  { group: "APIs and integrations", items: ["REST API design", "Webhooks", "Idempotent APIs", "Interbank settlement", "Interswitch", "Remita", "Stripe", "MassTransit", "RabbitMQ", "Azure Service Bus", "ERP integrations"] },
   { group: "Identity and security", items: ["OAuth 2.0", "OpenID Connect", "OpenIddict", "Keycloak", "ASP.NET Identity", "YARP gateway", "CSRF protection", "Rate limiting", "Maker-checker", "Audit trails"] },
   { group: "Dynamics 365 and Power Platform", items: ["Dynamics 365 CE", "Dataverse", "C# plugins", "Custom APIs", "Power Automate", "Model-driven apps", "PCF controls", "Solution ALM"] },
   { group: "Cloud and DevOps", items: ["Azure App Service", "Azure Functions", "Key Vault", "AKS", "Bicep", "Terraform", "Docker", "GitHub Actions", "Azure Pipelines", "Blue-green deployments"] },

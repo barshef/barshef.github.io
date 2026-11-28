@@ -1,6 +1,6 @@
 # Adebayo Ishola: public profile
 
-My one-page professional profile: who I am, what I do, the products I have built independently and the platforms I built in employment.
+My one-page professional profile: who I am, what I do, the personal projects I build in my own time and the platforms I built in employment.
 A static Next.js site, published to GitHub Pages.
 
 ## Run it
